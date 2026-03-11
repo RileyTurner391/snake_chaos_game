@@ -1,0 +1,131 @@
+//APPLES
+* Apple (Apple.cs)
+| - A class representing an apple. The apple is able to be constructed with a position, sprite, parent,
+| and whether it is respawnable or not.
+| - Has a function for creating the GameObect within the script. 
+| - Has a component called 'AppleComponent'.
+| - - The apple component handles collisions with the snake and is placed on the apple GameObject
+*
+
+
+
+//CARDS
+* Card (Card.cs)
+| - A basic scriptable object with the following parameters:
+| - - An enum for the effectiveness of the card.
+| - - A name for the card
+| - - Two descriptions: a tooltip and a in-depth description.
+| - - A sprite icon
+| - - An id number
+| - In addition, it also has an integer for getting the type of card, made to be overriden.
+*
+
+* CardUpgradable (CardUpgradable.cs)
+| - An extension of the card scriptable object, adding a field
+| for a Card to upgrade into.
+| - Its getType() function returns 1.
+*
+
+//DECK
+* Deck (Deck.cs)
+| - An object representing the deck of cards players will draw from.
+| - Has two functions, one for shuffling, and one for drawing a card.
+*
+
+* Hand (Hand.cs)
+| - An object representing the hand of a player, where the player will access their cards.
+| - Has a function for getting a card, drawing a card, removing a card, and changing a card.
+*
+
+
+
+//GRID
+* GridSBR (Grid.cs)
+| - An object which represents a grid of the playing field, created using a constructor.
+| - Can return a tile's location, the grid width and height, and create a visual by giving 
+| each tile a new GameObject.
+*
+
+* GameGrid (GameGrid.cs)
+| - Deprecated.
+*
+
+* Row (Row.cs)
+| - Deprecated
+*
+
+* SnakeGrid (SnakeGrid.cs)
+| - A manager for the playing field, including data on the players; objects placement; and functionality for
+| each type of object.
+| - Handles initial spawning and respawning of apples when taken, including reinitializing when it spawns on 
+| the player.
+| - The following objects are placed or updated via this script: apples, bricks, and the sun.
+| - - Apples have placement, respawning, and removing handled by this script.
+| - - Bricks only have placement handled by this script.
+| - - The sun has its growing function handled by this script.
+*
+
+* Tile (Tile.cs)
+| - Deprecated
+*
+
+
+
+//SNAKE
+* Detection (Detection.cs)
+| - A component added to items to collide and interact with one another.
+| - Has functionality for destroying players, snake segments, and blocks.
+| - A component can have multiple uses before destroying itself, or never be destroyed.
+*
+
+* Snake (Snake.cs)
+| - Handles the player, also starts up the SnakeGrid class by initializing its grid and apples.
+| - Handles player movement, allowing the player to move without moving into themselves.
+| - Handles creating the snake, adding the head; tail; and other essentials without prefabs.
+| - Handles changing the head and tail sprites accordingly.
+| - Handles adding a segment to the player.
+| - Handles checking for death on the player.
+| - Handles giving and using cards for the player.
+| - Holds the functionality of every single card type inside.
+*
+
+
+
+//UI
+* CameraChanger (CameraChanger.cs)
+| - On start, changes the camera's dimensoins according to the size of the SnakeGrid.
+*
+
+* CardUI (CardUI.cs)
+| - Handles the coloring and name text of cards displayed on the UI.
+*
+
+* TemplateCard (TemplateCard.cs)
+| Sets up a card template with appropriate colors?)
+*
+
+* Tooltip (Tooltip.cs)
+| - Displays the card name, description, and animates.
+*
+
+
+
+//UNSORTED
+* GameManager (GameManager.cs)
+| - Handles setting up the deck at the start of the game.
+| - Handles UI animations,  playing cards, andselection of cards from the player.
+| - Handles setting up the template cards with the appropriate card information.
+| - Handles upgrade UI and upgrading process.
+*
+
+* ISnakeCollide (OnColliderWithSnake.cs)
+| - Two interfaces: one for colliding with a normal item, and one for colliding with an apple instead.
+*
+
+* SnakeHead (SnakeHead.cs)
+| - Sets up the head of the snake, allowing for it to collide with items and apples and have the parent
+| snake respond accordingly.
+*
+
+* SnakeSegment (SnakeSegment.cs)
+| - Sets up a snake segment, allowing for it to collide with items accordingly.

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9995e8de319860e47837d9c63977c800, type: 3}
+  m_Name: Upgrade Card
+  m_EditorClassIdentifier: 
+  cardName: Upgrade
+  description: The mystical powers of this very wrench will allow you to increase
+    the power of a single card!
+  descriptiveDescription: 'On Use: Change this to a ''Back'' card; Black all non-upgradable
+    cards, only upgradable cards will be visible. Selecting an upgradable card will
+    upgrade it and use this card (Which is a ''Back'' card).'
+  icon: {fileID: 21300000, guid: dc3efd24189682d459ac90ef03350345, type: 3}
+  rarity: 3
+  id: 5
+  upgradedVersion: {fileID: 0}
